@@ -1,0 +1,1 @@
+"""HomoBench protein retrieval benchmark."""
